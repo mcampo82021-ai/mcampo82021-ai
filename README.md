@@ -8,9 +8,9 @@ Ingeniera industrial y administradora pública, con experiencia en control de op
 
 | Proyecto | Qué muestra |
 | --- | --- |
-| [screener-dividendos-python]([URL]) | Screener de dividendos en Python para tres capas de cartera: ETFs de dividendo, acciones con dividendo creciente y REITs. Usa datos públicos (Yahoo Finance y SEC EDGAR), con reglas de limpieza documentadas, un puntaje de 100 puntos y un precio máximo por descuento de dividendos |
-| [caso-ecommerce-woocommerce]([URL]) | Estudio de caso de una tienda WooCommerce que vende un ebook en PDF: entrega protegida, compra de prueba sin cobro, cumplimiento legal en el pago, consentimiento de cookies y contención de incidentes de seguridad |
-| [caso-ia-agentes]([URL]) | Estudio de caso de un proyecto real llevado con agentes de IA: roles por frente, informes como contrato entre sesiones, agentes de solo lectura, protocolo de despliegue seguro y auditoría cruzada entre modelos |
+| [screener-dividendos-python](https://github.com/mcampo82021-ai/screener-dividendos-python) | Screener de dividendos en Python para tres capas de cartera: ETFs de dividendo, acciones con dividendo creciente y REITs. Usa datos públicos (Yahoo Finance y SEC EDGAR), con reglas de limpieza documentadas, un puntaje de 100 puntos y un precio máximo por descuento de dividendos |
+| [caso-ecommerce-woocommerce](https://github.com/mcampo82021-ai/caso-ecommerce-woocommerce) | Estudio de caso de una tienda WooCommerce que vende un ebook en PDF: entrega protegida, compra de prueba sin cobro, cumplimiento legal en el pago, consentimiento de cookies y contención de incidentes de seguridad |
+| [caso-ia-agentes](https://github.com/mcampo82021-ai/caso-ia-agentes) | Estudio de caso de un proyecto real llevado con agentes de IA: roles por frente, informes como contrato entre sesiones, agentes de solo lectura, protocolo de despliegue seguro y auditoría cruzada entre modelos |
 
 ## Cómo trabajo
 
@@ -32,9 +32,9 @@ I am an industrial engineer and public administrator with experience in operatio
 - AI agents work in separate roles, where one builds, another reviews and I decide.
 
 **What I built:**
-- **[screener-dividendos-python]([URL]):** a Python dividend screener with documented data-cleaning rules and a transparent 100-point score.
-- **[caso-ecommerce-woocommerce]([URL]):** a case study on making a WooCommerce ebook store safe to sell.
-- **[caso-ia-agentes]([URL]):** a case study on running a real project with AI agents.
+- **[screener-dividendos-python](https://github.com/mcampo82021-ai/screener-dividendos-python):** a Python dividend screener with documented data-cleaning rules and a transparent 100-point score.
+- **[caso-ecommerce-woocommerce](https://github.com/mcampo82021-ai/caso-ecommerce-woocommerce):** a case study on making a WooCommerce ebook store safe to sell.
+- **[caso-ia-agentes](https://github.com/mcampo82021-ai/caso-ia-agentes):** a case study on running a real project with AI agents.
 
 ## Contacto / Contact
 
